@@ -8,6 +8,7 @@ public class GitRebaseDemoApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(GitRebaseDemoApplication.class, args);
+		System.out.println("Application started on main branch");
 	}
 
 }
